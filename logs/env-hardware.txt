@@ -1,0 +1,35 @@
+
+
+Name                      : AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     
+NumberOfCores             : 8
+NumberOfLogicalProcessors : 16
+
+
+
+
+
+Caption                : Microsoft Windows 11 Home China
+Version                : 10.0.26300
+TotalVisibleMemorySize : 32830324
+
+
+
+
+
+Name          : IddDesk Device
+DriverVersion : 25.0.0.4
+
+Name          : MuMu Virtual Display Adapter
+DriverVersion : 20.36.41.498
+
+Name          : Todesk Virtual Display Adapter
+DriverVersion : 16.44.2.509
+
+Name          : AMD Radeon 780M Graphics
+DriverVersion : 32.0.32031.5009
+
+Name          : Honor Virtual Display Device
+DriverVersion : 1.0.23.3
+
+
+

@@ -1,0 +1,12 @@
+# 核心依赖（手工 GAT 实现 + 实验）
+torch>=2.0
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.10
+pytest>=7.0
+matplotlib>=3.7
+# 与 PyG GATConv 对照测试（未安装时该组测试 SKIP）
+torch-geometric>=2.4
+# 生成汇报 PPT（可选）
+python-pptx>=1.0

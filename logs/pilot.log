@@ -1,0 +1,34 @@
+C:\Users\slh\Downloads\gat_ablation\train.py:75: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  curve["train_loss"].append(float(loss))
+[ 1/24] hidden=16 dropout=0.2 lr=0.005 wd=0.0005 best_epoch=250 mean_fold_f1=0.9809 f1@300=0.9681 (7.6s)
+[ 2/24] hidden=16 dropout=0.2 lr=0.005 wd=0.005 best_epoch=300 mean_fold_f1=0.9808 f1@300=0.9808 (13.6s)
+[ 3/24] hidden=16 dropout=0.2 lr=0.01 wd=0.0005 best_epoch=150 mean_fold_f1=0.9872 f1@300=0.9808 (19.7s)
+[ 4/24] hidden=16 dropout=0.2 lr=0.01 wd=0.005 best_epoch=250 mean_fold_f1=0.9810 f1@300=0.9741 (25.7s)
+[ 5/24] hidden=16 dropout=0.2 lr=0.02 wd=0.0005 best_epoch=150 mean_fold_f1=0.9872 f1@300=0.9808 (31.6s)
+[ 6/24] hidden=16 dropout=0.2 lr=0.02 wd=0.005 best_epoch=150 mean_fold_f1=0.9810 f1@300=0.9742 (37.3s)
+[ 7/24] hidden=16 dropout=0.5 lr=0.005 wd=0.0005 best_epoch=100 mean_fold_f1=0.9745 f1@300=0.9553 (43.5s)
+[ 8/24] hidden=16 dropout=0.5 lr=0.005 wd=0.005 best_epoch=100 mean_fold_f1=0.9679 f1@300=0.9488 (49.6s)
+[ 9/24] hidden=16 dropout=0.5 lr=0.01 wd=0.0005 best_epoch=225 mean_fold_f1=0.9683 f1@300=0.9616 (55.4s)
+[10/24] hidden=16 dropout=0.5 lr=0.01 wd=0.005 best_epoch=200 mean_fold_f1=0.9683 f1@300=0.9427 (61.4s)
+[11/24] hidden=16 dropout=0.5 lr=0.02 wd=0.0005 best_epoch=300 mean_fold_f1=0.9747 f1@300=0.9747 (67.2s)
+[12/24] hidden=16 dropout=0.5 lr=0.02 wd=0.005 best_epoch=225 mean_fold_f1=0.9747 f1@300=0.9619 (73.0s)
+[13/24] hidden=32 dropout=0.2 lr=0.005 wd=0.0005 best_epoch=200 mean_fold_f1=0.9742 f1@300=0.9742 (78.7s)
+[14/24] hidden=32 dropout=0.2 lr=0.005 wd=0.005 best_epoch=250 mean_fold_f1=0.9806 f1@300=0.9675 (84.2s)
+[15/24] hidden=32 dropout=0.2 lr=0.01 wd=0.0005 best_epoch=125 mean_fold_f1=0.9806 f1@300=0.9742 (89.8s)
+[16/24] hidden=32 dropout=0.2 lr=0.01 wd=0.005 best_epoch=125 mean_fold_f1=0.9869 f1@300=0.9806 (95.6s)
+[17/24] hidden=32 dropout=0.2 lr=0.02 wd=0.0005 best_epoch=225 mean_fold_f1=0.9806 f1@300=0.9805 (101.6s)
+[18/24] hidden=32 dropout=0.2 lr=0.02 wd=0.005 best_epoch=150 mean_fold_f1=0.9809 f1@300=0.9678 (107.4s)
+[19/24] hidden=32 dropout=0.5 lr=0.005 wd=0.0005 best_epoch=275 mean_fold_f1=0.9621 f1@300=0.9619 (113.1s)
+[20/24] hidden=32 dropout=0.5 lr=0.005 wd=0.005 best_epoch=175 mean_fold_f1=0.9683 f1@300=0.9621 (118.8s)
+[21/24] hidden=32 dropout=0.5 lr=0.01 wd=0.0005 best_epoch=300 mean_fold_f1=0.9747 f1@300=0.9747 (124.4s)
+[22/24] hidden=32 dropout=0.5 lr=0.01 wd=0.005 best_epoch=75 mean_fold_f1=0.9683 f1@300=0.9559 (130.2s)
+[23/24] hidden=32 dropout=0.5 lr=0.02 wd=0.0005 best_epoch=75 mean_fold_f1=0.9490 f1@300=0.9471 (135.8s)
+[24/24] hidden=32 dropout=0.5 lr=0.02 wd=0.005 best_epoch=225 mean_fold_f1=0.9683 f1@300=0.9425 (141.5s)
+
+TOP 5:
+{'hidden': 16, 'dropout': 0.2, 'lr': 0.01, 'weight_decay': 0.0005, 'heads': 4, 'epochs': 300} best_epoch 150 f1 0.9872
+{'hidden': 16, 'dropout': 0.2, 'lr': 0.02, 'weight_decay': 0.0005, 'heads': 4, 'epochs': 300} best_epoch 150 f1 0.9872
+{'hidden': 32, 'dropout': 0.2, 'lr': 0.01, 'weight_decay': 0.005, 'heads': 4, 'epochs': 300} best_epoch 125 f1 0.9869
+{'hidden': 16, 'dropout': 0.2, 'lr': 0.01, 'weight_decay': 0.005, 'heads': 4, 'epochs': 300} best_epoch 250 f1 0.981
+{'hidden': 16, 'dropout': 0.2, 'lr': 0.02, 'weight_decay': 0.005, 'heads': 4, 'epochs': 300} best_epoch 150 f1 0.981

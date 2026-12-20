@@ -1,0 +1,1219 @@
+{
+  "model": "gat_h4 (hidden=32, 4 heads x 8 ch hidden; output 4 heads x 3 classes averaged)",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_edges_used": 2016,
+  "layer1": {
+    "per_seed": [
+      {
+        "head0": {
+          "mean_normalized_entropy": 0.8991010185222,
+          "std_normalized_entropy": 0.1105437077510099,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.15127553045749664,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.29999083280563354,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8282227516174316,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8296467535770856,
+          "per_target_attention_mass_gain": 0.023831735262067326,
+          "targets_attention_more_homophilous": 52,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.7756410256410257,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head1": {
+          "mean_normalized_entropy": 0.977174674117853,
+          "std_normalized_entropy": 0.029693595126343994,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14619062840938568,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.19496695697307587,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8333016037940979,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8258104769465251,
+          "per_target_attention_mass_gain": 0.019995458631506768,
+          "targets_attention_more_homophilous": 45,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6858974358974359,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head2": {
+          "mean_normalized_entropy": 0.9923905183936647,
+          "std_normalized_entropy": 0.010188710916271689,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14285023510456085,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.16787780821323395,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8271054029464722,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8201401080840673,
+          "per_target_attention_mass_gain": 0.014325089769049004,
+          "targets_attention_more_homophilous": 46,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6923076923076923,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head3": {
+          "mean_normalized_entropy": 0.9409612090376883,
+          "std_normalized_entropy": 0.06889808304026698,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14258573949337006,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.24484457075595856,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8063139319419861,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.7985940486765825,
+          "per_target_attention_mass_gain": -0.007220969638435833,
+          "targets_attention_more_homophilous": 40,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6730769230769231,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        }
+      },
+      {
+        "head0": {
+          "mean_normalized_entropy": 0.9799883513585186,
+          "std_normalized_entropy": 0.02517724499681323,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14602985978126526,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.18805061280727386,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8330778479576111,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8262404599824013,
+          "per_target_attention_mass_gain": 0.02042544166738297,
+          "targets_attention_more_homophilous": 46,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6730769230769231,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head1": {
+          "mean_normalized_entropy": 0.9779735902988508,
+          "std_normalized_entropy": 0.028410203848830893,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14477244019508362,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.1954110562801361,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8329194188117981,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8247566283322297,
+          "per_target_attention_mass_gain": 0.018941610017211445,
+          "targets_attention_more_homophilous": 46,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6987179487179487,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head2": {
+          "mean_normalized_entropy": 0.7511168284354821,
+          "std_normalized_entropy": 0.21758409144145802,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14600159227848053,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.43628454208374023,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8277820944786072,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8330673767635838,
+          "per_target_attention_mass_gain": 0.027252358448565443,
+          "targets_attention_more_homophilous": 61,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.8205128205128205,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head3": {
+          "mean_normalized_entropy": 0.9385212705340561,
+          "std_normalized_entropy": 0.0724205820755961,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14117011427879333,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.2480795681476593,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.7987595796585083,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.7935253605246544,
+          "per_target_attention_mass_gain": -0.012289657790363928,
+          "targets_attention_more_homophilous": 39,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6538461538461539,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        }
+      },
+      {
+        "head0": {
+          "mean_normalized_entropy": 0.8622397647672959,
+          "std_normalized_entropy": 0.13075692520678295,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14761961996555328,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.3401050865650177,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8198381066322327,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8179159420423019,
+          "per_target_attention_mass_gain": 0.012100923727283547,
+          "targets_attention_more_homophilous": 44,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.7051282051282052,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head1": {
+          "mean_normalized_entropy": 0.9241403105057046,
+          "std_normalized_entropy": 0.08415464901787639,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1501782089471817,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.27348920702934265,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8274412751197815,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8277276818377849,
+          "per_target_attention_mass_gain": 0.021912663522766624,
+          "targets_attention_more_homophilous": 51,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.7628205128205128,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head2": {
+          "mean_normalized_entropy": 0.9511009314077565,
+          "std_normalized_entropy": 0.05838329987666306,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14581677317619324,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.2395155280828476,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8305877447128296,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8211168203598413,
+          "per_target_attention_mass_gain": 0.015301802044823055,
+          "targets_attention_more_homophilous": 47,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.7307692307692307,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head3": {
+          "mean_normalized_entropy": 0.9679857183612447,
+          "std_normalized_entropy": 0.040406348935072695,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1471116989850998,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.21030190587043762,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8326683640480042,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8260969871129745,
+          "per_target_attention_mass_gain": 0.02028196879795619,
+          "targets_attention_more_homophilous": 47,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6923076923076923,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        }
+      },
+      {
+        "head0": {
+          "mean_normalized_entropy": 0.916006026099618,
+          "std_normalized_entropy": 0.09315782349427947,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1419033408164978,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.2717295289039612,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.7928763031959534,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.788759916734237,
+          "per_target_attention_mass_gain": -0.017055101580781377,
+          "targets_attention_more_homophilous": 40,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6666666666666666,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head1": {
+          "mean_normalized_entropy": 0.9793066871960927,
+          "std_normalized_entropy": 0.02611240826559547,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1446218490600586,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.1918340027332306,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8325465321540833,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8249361590506175,
+          "per_target_attention_mass_gain": 0.019121140735599146,
+          "targets_attention_more_homophilous": 47,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6858974358974359,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head2": {
+          "mean_normalized_entropy": 0.8117634733230681,
+          "std_normalized_entropy": 0.19669391707232384,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14901691675186157,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.37726810574531555,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8241958618164062,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8318810287791376,
+          "per_target_attention_mass_gain": 0.02606601046411928,
+          "targets_attention_more_homophilous": 55,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.8076923076923077,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head3": {
+          "mean_normalized_entropy": 0.9662965397893458,
+          "std_normalized_entropy": 0.0411735335684032,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1433502584695816,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.21903778612613678,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8294568657875061,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8200293885400662,
+          "per_target_attention_mass_gain": 0.014214370225047889,
+          "targets_attention_more_homophilous": 47,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.7371794871794872,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        }
+      },
+      {
+        "head0": {
+          "mean_normalized_entropy": 0.9385086528432626,
+          "std_normalized_entropy": 0.06795024674286158,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14225150644779205,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.24950428307056427,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8067135810852051,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.7983335328216736,
+          "per_target_attention_mass_gain": -0.007481485493344702,
+          "targets_attention_more_homophilous": 41,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6730769230769231,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head1": {
+          "mean_normalized_entropy": 0.8137441012104943,
+          "std_normalized_entropy": 0.1877876273539533,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.15017397701740265,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.37349969148635864,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8252033591270447,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8336372426711023,
+          "per_target_attention_mass_gain": 0.02782222435608397,
+          "targets_attention_more_homophilous": 56,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.8333333333333334,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head2": {
+          "mean_normalized_entropy": 0.9761734759462973,
+          "std_normalized_entropy": 0.03526053007312909,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14356203377246857,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.1934395730495453,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8253008127212524,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8141157728357192,
+          "per_target_attention_mass_gain": 0.008300754520700964,
+          "targets_attention_more_homophilous": 41,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6602564102564102,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head3": {
+          "mean_normalized_entropy": 0.9750213956461631,
+          "std_normalized_entropy": 0.03157621839261916,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14524421095848083,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.1993301510810852,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8328774571418762,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8254183860352406,
+          "per_target_attention_mass_gain": 0.0196033677202223,
+          "targets_attention_more_homophilous": 46,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6858974358974359,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        }
+      }
+    ],
+    "aggregated": {
+      "head0": {
+        "mean_normalized_entropy": {
+          "mean": 0.9191687627181789,
+          "std": 0.04395077297430534
+        },
+        "std_normalized_entropy": {
+          "mean": 0.08551718963834944,
+          "std": 0.040868221061426444
+        },
+        "uniform_baseline_normalized_entropy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "mean_self_loop_alpha": {
+          "mean": 0.145815971493721,
+          "std": 0.003908956701232179
+        },
+        "uniform_baseline_mean_self_loop_alpha": {
+          "mean": 0.1370315275002775,
+          "std": 0.0
+        },
+        "mean_max_alpha_per_target": {
+          "mean": 0.2698760688304901,
+          "std": 0.056905325242754635
+        },
+        "edge_homophily_labeled_nonself_pooled": {
+          "mean": 0.8195876288659794,
+          "std": 0.0
+        },
+        "attention_weighted_homophily_labeled_nonself_pooled": {
+          "mean": 0.8161457180976868,
+          "std": 0.016405916400887725
+        },
+        "per_target_same_class_edge_share_mean": {
+          "mean": 0.8058150183150182,
+          "std": 1.2412670766236366e-16
+        },
+        "per_target_same_class_attention_mass_mean": {
+          "mean": 0.8121793210315398,
+          "std": 0.017859941193511385
+        },
+        "per_target_attention_mass_gain": {
+          "mean": 0.006364302716521553,
+          "std": 0.017859941193511402
+        },
+        "targets_attention_more_homophilous": {
+          "mean": 44.6,
+          "std": 4.774934554525329
+        },
+        "targets_with_labeled_neighbor": {
+          "mean": 156.0,
+          "std": 0.0
+        },
+        "top1_labeled_neighbor_same_class_rate": {
+          "mean": 0.6987179487179487,
+          "std": 0.04555343078061505
+        },
+        "random_labeled_neighbor_same_class_rate": {
+          "mean": 0.8076923076923077,
+          "std": 0.0
+        }
+      },
+      "head1": {
+        "mean_normalized_entropy": {
+          "mean": 0.9344678726657991,
+          "std": 0.07142832977901226
+        },
+        "std_normalized_entropy": {
+          "mean": 0.07123169672252001,
+          "std": 0.06954698409778881
+        },
+        "uniform_baseline_normalized_entropy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "mean_self_loop_alpha": {
+          "mean": 0.14718742072582244,
+          "std": 0.0027960783485948596
+        },
+        "uniform_baseline_mean_self_loop_alpha": {
+          "mean": 0.1370315275002775,
+          "std": 0.0
+        },
+        "mean_max_alpha_per_target": {
+          "mean": 0.24584018290042878,
+          "std": 0.07922952115827035
+        },
+        "edge_homophily_labeled_nonself_pooled": {
+          "mean": 0.8195876288659794,
+          "std": 0.0
+        },
+        "attention_weighted_homophily_labeled_nonself_pooled": {
+          "mean": 0.8302824378013611,
+          "std": 0.0037102695637321464
+        },
+        "per_target_same_class_edge_share_mean": {
+          "mean": 0.8058150183150182,
+          "std": 1.2412670766236366e-16
+        },
+        "per_target_same_class_attention_mass_mean": {
+          "mean": 0.8273736377676519,
+          "std": 0.0036943066407620516
+        },
+        "per_target_attention_mass_gain": {
+          "mean": 0.02155861945263359,
+          "std": 0.0036943066407620494
+        },
+        "targets_attention_more_homophilous": {
+          "mean": 49.0,
+          "std": 4.527692569068709
+        },
+        "targets_with_labeled_neighbor": {
+          "mean": 156.0,
+          "std": 0.0
+        },
+        "top1_labeled_neighbor_same_class_rate": {
+          "mean": 0.7333333333333333,
+          "std": 0.06435846357954428
+        },
+        "random_labeled_neighbor_same_class_rate": {
+          "mean": 0.8076923076923077,
+          "std": 0.0
+        }
+      },
+      "head2": {
+        "mean_normalized_entropy": {
+          "mean": 0.8965090455012538,
+          "std": 0.10821351708091792
+        },
+        "std_normalized_entropy": {
+          "mean": 0.10362210987596913,
+          "std": 0.09630595789148201
+        },
+        "uniform_baseline_normalized_entropy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "mean_self_loop_alpha": {
+          "mean": 0.14544951021671296,
+          "std": 0.0024230592495636367
+        },
+        "uniform_baseline_mean_self_loop_alpha": {
+          "mean": 0.1370315275002775,
+          "std": 0.0
+        },
+        "mean_max_alpha_per_target": {
+          "mean": 0.28287711143493655,
+          "std": 0.11784273366428358
+        },
+        "edge_homophily_labeled_nonself_pooled": {
+          "mean": 0.8195876288659794,
+          "std": 0.0
+        },
+        "attention_weighted_homophily_labeled_nonself_pooled": {
+          "mean": 0.8269943833351135,
+          "std": 0.00246195878851339
+        },
+        "per_target_same_class_edge_share_mean": {
+          "mean": 0.8058150183150182,
+          "std": 1.2412670766236366e-16
+        },
+        "per_target_same_class_attention_mass_mean": {
+          "mean": 0.8240642213644698,
+          "std": 0.008142738346946251
+        },
+        "per_target_attention_mass_gain": {
+          "mean": 0.01824920304945155,
+          "std": 0.008142738346946229
+        },
+        "targets_attention_more_homophilous": {
+          "mean": 50.0,
+          "std": 7.937253933193772
+        },
+        "targets_with_labeled_neighbor": {
+          "mean": 156.0,
+          "std": 0.0
+        },
+        "top1_labeled_neighbor_same_class_rate": {
+          "mean": 0.7423076923076922,
+          "std": 0.0702793337111064
+        },
+        "random_labeled_neighbor_same_class_rate": {
+          "mean": 0.8076923076923077,
+          "std": 0.0
+        }
+      },
+      "head3": {
+        "mean_normalized_entropy": {
+          "mean": 0.9577572266736997,
+          "std": 0.016790783618063274
+        },
+        "std_normalized_entropy": {
+          "mean": 0.050894953202391624,
+          "std": 0.018474277497192975
+        },
+        "uniform_baseline_normalized_entropy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "mean_self_loop_alpha": {
+          "mean": 0.14389240443706514,
+          "std": 0.0023239727563652453
+        },
+        "uniform_baseline_mean_self_loop_alpha": {
+          "mean": 0.1370315275002775,
+          "std": 0.0
+        },
+        "mean_max_alpha_per_target": {
+          "mean": 0.2243187963962555,
+          "std": 0.021416561182067705
+        },
+        "edge_homophily_labeled_nonself_pooled": {
+          "mean": 0.8195876288659794,
+          "std": 0.0
+        },
+        "attention_weighted_homophily_labeled_nonself_pooled": {
+          "mean": 0.8200152397155762,
+          "std": 0.01623431099972921
+        },
+        "per_target_same_class_edge_share_mean": {
+          "mean": 0.8058150183150182,
+          "std": 1.2412670766236366e-16
+        },
+        "per_target_same_class_attention_mass_mean": {
+          "mean": 0.8127328341779038,
+          "std": 0.015504804213128413
+        },
+        "per_target_attention_mass_gain": {
+          "mean": 0.006917815862885324,
+          "std": 0.015504804213128394
+        },
+        "targets_attention_more_homophilous": {
+          "mean": 43.8,
+          "std": 3.96232255123179
+        },
+        "targets_with_labeled_neighbor": {
+          "mean": 156.0,
+          "std": 0.0
+        },
+        "top1_labeled_neighbor_same_class_rate": {
+          "mean": 0.6884615384615385,
+          "std": 0.0309423548362748
+        },
+        "random_labeled_neighbor_same_class_rate": {
+          "mean": 0.8076923076923077,
+          "std": 0.0
+        }
+      }
+    }
+  },
+  "layer2": {
+    "per_seed": [
+      {
+        "head0": {
+          "mean_normalized_entropy": 0.9815500566104227,
+          "std_normalized_entropy": 0.028063160780403242,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14071372151374817,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.17989085614681244,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8321137428283691,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8248865106740059,
+          "per_target_attention_mass_gain": 0.019071492358987585,
+          "targets_attention_more_homophilous": 38,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6858974358974359,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head1": {
+          "mean_normalized_entropy": 0.9781098474116161,
+          "std_normalized_entropy": 0.032532620607045926,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14273694157600403,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.18379519879817963,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8433516025543213,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.835212632918205,
+          "per_target_attention_mass_gain": 0.0293976146031867,
+          "targets_attention_more_homophilous": 47,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6730769230769231,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head2": {
+          "mean_normalized_entropy": 0.9812424879092458,
+          "std_normalized_entropy": 0.016652017599465264,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14112745225429535,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.18873147666454315,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8290952444076538,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8258535953668448,
+          "per_target_attention_mass_gain": 0.020038577051826448,
+          "targets_attention_more_homophilous": 53,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.7371794871794872,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head3": {
+          "mean_normalized_entropy": 0.989746384951166,
+          "std_normalized_entropy": 0.013714951329673559,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.13961590826511383,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.17002929747104645,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.823570728302002,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8202350951540165,
+          "per_target_attention_mass_gain": 0.01442007683899813,
+          "targets_attention_more_homophilous": 51,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.7307692307692307,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        }
+      },
+      {
+        "head0": {
+          "mean_normalized_entropy": 0.9703237172419444,
+          "std_normalized_entropy": 0.04659478236475537,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1458362489938736,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.197828009724617,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8454532623291016,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8345758060996349,
+          "per_target_attention_mass_gain": 0.028760787784616586,
+          "targets_attention_more_homophilous": 40,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6858974358974359,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head1": {
+          "mean_normalized_entropy": 0.9573722000185751,
+          "std_normalized_entropy": 0.044892170254715084,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.13873693346977234,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.22635085880756378,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8330117464065552,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8298417930610669,
+          "per_target_attention_mass_gain": 0.024026774746048578,
+          "targets_attention_more_homophilous": 54,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.7435897435897436,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head2": {
+          "mean_normalized_entropy": 0.9760376959381841,
+          "std_normalized_entropy": 0.02293318670922918,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1391042321920395,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.19523046910762787,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8302313685417175,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8280022928538995,
+          "per_target_attention_mass_gain": 0.022187274538881172,
+          "targets_attention_more_homophilous": 53,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.7307692307692307,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head3": {
+          "mean_normalized_entropy": 0.9798588003093159,
+          "std_normalized_entropy": 0.02864483817137168,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14112848043441772,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.18361765146255493,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.824940025806427,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8178392903736005,
+          "per_target_attention_mass_gain": 0.01202427205858213,
+          "targets_attention_more_homophilous": 39,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6538461538461539,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        }
+      },
+      {
+        "head0": {
+          "mean_normalized_entropy": 0.9451631143154505,
+          "std_normalized_entropy": 0.050012303857081566,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1400897055864334,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.23729915916919708,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8285753726959229,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8291808624680226,
+          "per_target_attention_mass_gain": 0.02336584415300425,
+          "targets_attention_more_homophilous": 51,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.7435897435897436,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head1": {
+          "mean_normalized_entropy": 0.9823408790766995,
+          "std_normalized_entropy": 0.026117430211069735,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14249935746192932,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.1790609210729599,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8391907811164856,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8305136279608959,
+          "per_target_attention_mass_gain": 0.024698609645877563,
+          "targets_attention_more_homophilous": 45,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6602564102564102,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head2": {
+          "mean_normalized_entropy": 0.9760993968882884,
+          "std_normalized_entropy": 0.036208552176722635,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14136619865894318,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.18931031227111816,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8296912312507629,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8232001417722458,
+          "per_target_attention_mass_gain": 0.017385123457227432,
+          "targets_attention_more_homophilous": 40,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6858974358974359,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head3": {
+          "mean_normalized_entropy": 0.9910026162597695,
+          "std_normalized_entropy": 0.01396712394860358,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.13980332016944885,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.16384516656398773,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8237587809562683,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8184177496303351,
+          "per_target_attention_mass_gain": 0.012602731315316733,
+          "targets_attention_more_homophilous": 43,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6538461538461539,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        }
+      },
+      {
+        "head0": {
+          "mean_normalized_entropy": 0.9910984860564288,
+          "std_normalized_entropy": 0.013248616486726929,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14208851754665375,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.16638533771038055,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8342288136482239,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8259828191919204,
+          "per_target_attention_mass_gain": 0.020167800876902137,
+          "targets_attention_more_homophilous": 45,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6666666666666666,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head1": {
+          "mean_normalized_entropy": 0.9896914042303152,
+          "std_normalized_entropy": 0.01493337130393401,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1392292082309723,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.1675489991903305,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8234668970108032,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8171576108687963,
+          "per_target_attention_mass_gain": 0.011342592553778008,
+          "targets_attention_more_homophilous": 41,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6602564102564102,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head2": {
+          "mean_normalized_entropy": 0.9019636250721939,
+          "std_normalized_entropy": 0.09285102830258833,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1443832367658615,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.2839590013027191,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8313553929328918,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8354364669857881,
+          "per_target_attention_mass_gain": 0.029621448670769778,
+          "targets_attention_more_homophilous": 54,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.75,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head3": {
+          "mean_normalized_entropy": 0.9815189315310552,
+          "std_normalized_entropy": 0.028785853211543755,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14391835033893585,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.18042223155498505,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8434781432151794,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8337406862813693,
+          "per_target_attention_mass_gain": 0.027925667966350966,
+          "targets_attention_more_homophilous": 45,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6730769230769231,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        }
+      },
+      {
+        "head0": {
+          "mean_normalized_entropy": 0.9956032131654585,
+          "std_normalized_entropy": 0.006941637420650276,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14096984267234802,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.15691858530044556,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8289704322814941,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8210061631905727,
+          "per_target_attention_mass_gain": 0.015191144875554374,
+          "targets_attention_more_homophilous": 39,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6666666666666666,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head1": {
+          "mean_normalized_entropy": 0.9865546678284327,
+          "std_normalized_entropy": 0.020345446227606347,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1428825706243515,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.17327208817005157,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8400701880455017,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8309277580716671,
+          "per_target_attention_mass_gain": 0.025112739756648794,
+          "targets_attention_more_homophilous": 45,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6666666666666666,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head2": {
+          "mean_normalized_entropy": 0.9806324978430921,
+          "std_normalized_entropy": 0.02909573027512679,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.14401058852672577,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.18443022668361664,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8410066962242126,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.8312923723879533,
+          "per_target_attention_mass_gain": 0.025477354072934978,
+          "targets_attention_more_homophilous": 39,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.6538461538461539,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        },
+        "head3": {
+          "mean_normalized_entropy": 0.9151127231306712,
+          "std_normalized_entropy": 0.07783224296296172,
+          "uniform_baseline_normalized_entropy": 1.0,
+          "mean_self_loop_alpha": 0.1396079808473587,
+          "uniform_baseline_mean_self_loop_alpha": 0.1370315275002775,
+          "mean_max_alpha_per_target": 0.2733321785926819,
+          "edge_homophily_labeled_nonself_pooled": 0.8195876288659794,
+          "attention_weighted_homophily_labeled_nonself_pooled": 0.8236680030822754,
+          "per_target_same_class_edge_share_mean": 0.8058150183150183,
+          "per_target_same_class_attention_mass_mean": 0.829237731698996,
+          "per_target_attention_mass_gain": 0.023422713383977663,
+          "targets_attention_more_homophilous": 50,
+          "targets_with_labeled_neighbor": 156,
+          "top1_labeled_neighbor_same_class_rate": 0.7564102564102564,
+          "random_labeled_neighbor_same_class_rate": 0.8076923076923077
+        }
+      }
+    ],
+    "aggregated": {
+      "head0": {
+        "mean_normalized_entropy": {
+          "mean": 0.976747717477941,
+          "std": 0.020145667484118994
+        },
+        "std_normalized_entropy": {
+          "mean": 0.028972100181923477,
+          "std": 0.019278514581223767
+        },
+        "uniform_baseline_normalized_entropy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "mean_self_loop_alpha": {
+          "mean": 0.1419396072626114,
+          "std": 0.0022951779068205377
+        },
+        "uniform_baseline_mean_self_loop_alpha": {
+          "mean": 0.1370315275002775,
+          "std": 0.0
+        },
+        "mean_max_alpha_per_target": {
+          "mean": 0.18766438961029053,
+          "std": 0.031723177165600296
+        },
+        "edge_homophily_labeled_nonself_pooled": {
+          "mean": 0.8195876288659794,
+          "std": 0.0
+        },
+        "attention_weighted_homophily_labeled_nonself_pooled": {
+          "mean": 0.8338683247566223,
+          "std": 0.0068815692388608215
+        },
+        "per_target_same_class_edge_share_mean": {
+          "mean": 0.8058150183150182,
+          "std": 1.2412670766236366e-16
+        },
+        "per_target_same_class_attention_mass_mean": {
+          "mean": 0.8271264323248312,
+          "std": 0.005086665094277028
+        },
+        "per_target_attention_mass_gain": {
+          "mean": 0.021311414009812985,
+          "std": 0.005086665094277038
+        },
+        "targets_attention_more_homophilous": {
+          "mean": 42.6,
+          "std": 5.412947441089743
+        },
+        "targets_with_labeled_neighbor": {
+          "mean": 156.0,
+          "std": 0.0
+        },
+        "top1_labeled_neighbor_same_class_rate": {
+          "mean": 0.6897435897435897,
+          "std": 0.03159937831760576
+        },
+        "random_labeled_neighbor_same_class_rate": {
+          "mean": 0.8076923076923077,
+          "std": 0.0
+        }
+      },
+      "head1": {
+        "mean_normalized_entropy": {
+          "mean": 0.9788137997131278,
+          "std": 0.012756580207407251
+        },
+        "std_normalized_entropy": {
+          "mean": 0.027764207720874224,
+          "std": 0.011602641115633283
+        },
+        "uniform_baseline_normalized_entropy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "mean_self_loop_alpha": {
+          "mean": 0.1412170022726059,
+          "std": 0.0020512700133501456
+        },
+        "uniform_baseline_mean_self_loop_alpha": {
+          "mean": 0.1370315275002775,
+          "std": 0.0
+        },
+        "mean_max_alpha_per_target": {
+          "mean": 0.18600561320781708,
+          "std": 0.02336473188425262
+        },
+        "edge_homophily_labeled_nonself_pooled": {
+          "mean": 0.8195876288659794,
+          "std": 0.0
+        },
+        "attention_weighted_homophily_labeled_nonself_pooled": {
+          "mean": 0.8358182430267334,
+          "std": 0.007852336070649028
+        },
+        "per_target_same_class_edge_share_mean": {
+          "mean": 0.8058150183150182,
+          "std": 1.2412670766236366e-16
+        },
+        "per_target_same_class_attention_mass_mean": {
+          "mean": 0.8287306845761263,
+          "std": 0.0068042683381109624
+        },
+        "per_target_attention_mass_gain": {
+          "mean": 0.02291566626110793,
+          "std": 0.006804268338110974
+        },
+        "targets_attention_more_homophilous": {
+          "mean": 46.4,
+          "std": 4.774934554525329
+        },
+        "targets_with_labeled_neighbor": {
+          "mean": 156.0,
+          "std": 0.0
+        },
+        "top1_labeled_neighbor_same_class_rate": {
+          "mean": 0.6807692307692308,
+          "std": 0.03551767994152583
+        },
+        "random_labeled_neighbor_same_class_rate": {
+          "mean": 0.8076923076923077,
+          "std": 0.0
+        }
+      },
+      "head2": {
+        "mean_normalized_entropy": {
+          "mean": 0.963195140730201,
+          "std": 0.03431660576282231
+        },
+        "std_normalized_entropy": {
+          "mean": 0.03954810301262644,
+          "std": 0.030667135141353434
+        },
+        "uniform_baseline_normalized_entropy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "mean_self_loop_alpha": {
+          "mean": 0.14199834167957306,
+          "std": 0.0021949251047531358
+        },
+        "uniform_baseline_mean_self_loop_alpha": {
+          "mean": 0.1370315275002775,
+          "std": 0.0
+        },
+        "mean_max_alpha_per_target": {
+          "mean": 0.208332297205925,
+          "std": 0.042451128736672776
+        },
+        "edge_homophily_labeled_nonself_pooled": {
+          "mean": 0.8195876288659794,
+          "std": 0.0
+        },
+        "attention_weighted_homophily_labeled_nonself_pooled": {
+          "mean": 0.8322759866714478,
+          "std": 0.004951043510111645
+        },
+        "per_target_same_class_edge_share_mean": {
+          "mean": 0.8058150183150182,
+          "std": 1.2412670766236366e-16
+        },
+        "per_target_same_class_attention_mass_mean": {
+          "mean": 0.8287569738733463,
+          "std": 0.004767635867491837
+        },
+        "per_target_attention_mass_gain": {
+          "mean": 0.02294195555832796,
+          "std": 0.00476763586749184
+        },
+        "targets_attention_more_homophilous": {
+          "mean": 47.8,
+          "std": 7.5960516059331775
+        },
+        "targets_with_labeled_neighbor": {
+          "mean": 156.0,
+          "std": 0.0
+        },
+        "top1_labeled_neighbor_same_class_rate": {
+          "mean": 0.7115384615384616,
+          "std": 0.04028783682684787
+        },
+        "random_labeled_neighbor_same_class_rate": {
+          "mean": 0.8076923076923077,
+          "std": 0.0
+        }
+      },
+      "head3": {
+        "mean_normalized_entropy": {
+          "mean": 0.9714478912363956,
+          "std": 0.03187099995497113
+        },
+        "std_normalized_entropy": {
+          "mean": 0.032589001924830864,
+          "std": 0.02636273578706288
+        },
+        "uniform_baseline_normalized_entropy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "mean_self_loop_alpha": {
+          "mean": 0.140814808011055,
+          "std": 0.0018471102719989712
+        },
+        "uniform_baseline_mean_self_loop_alpha": {
+          "mean": 0.1370315275002775,
+          "std": 0.0
+        },
+        "mean_max_alpha_per_target": {
+          "mean": 0.1942493051290512,
+          "std": 0.0449147562372573
+        },
+        "edge_homophily_labeled_nonself_pooled": {
+          "mean": 0.8195876288659794,
+          "std": 0.0
+        },
+        "attention_weighted_homophily_labeled_nonself_pooled": {
+          "mean": 0.8278831362724304,
+          "std": 0.008735568926057495
+        },
+        "per_target_same_class_edge_share_mean": {
+          "mean": 0.8058150183150182,
+          "std": 1.2412670766236366e-16
+        },
+        "per_target_same_class_attention_mass_mean": {
+          "mean": 0.8238941106276634,
+          "std": 0.007168492006283475
+        },
+        "per_target_attention_mass_gain": {
+          "mean": 0.018079092312645123,
+          "std": 0.007168492006283485
+        },
+        "targets_attention_more_homophilous": {
+          "mean": 45.6,
+          "std": 4.979959839195493
+        },
+        "targets_with_labeled_neighbor": {
+          "mean": 156.0,
+          "std": 0.0
+        },
+        "top1_labeled_neighbor_same_class_rate": {
+          "mean": 0.6935897435897436,
+          "std": 0.047192723895656284
+        },
+        "random_labeled_neighbor_same_class_rate": {
+          "mean": 0.8076923076923077,
+          "std": 0.0
+        }
+      }
+    }
+  }
+}
